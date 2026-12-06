@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <button class="btn btn-primary"  onclick="jatek('Kő')">Kő</button>    
+        <button class="btn btn-primary"  onclick="jatek('Papír')">Papír</button>    
+        <button class="btn btn-primary"  onclick="jatek('Olló')">Olló</button>   
+        <p id="jatekos">Játékos nyert körei: <span id="jatekosNyertKorei">0</span></p>
+        <p id=""gep">A gép nyert körei: <span id="gepNyertKorei">0</span></p>
+        <p id="dont">Döntetlenek száma: <span id="dontetlen">0</span></p>
+        <p id="azAllas">Jelenlegi állás: <span id="allas"> </span></p>
+        <p id="uzenet"> </p>
+ 
+        <div>
+            <button class="btn btn-danger"  onclick="torol()">Eredmények törlése</button>  
+        </div>
+    </div>
+    <!-- A body végén: -->
+    <script src="script.js"></script>
+</body>
+</html>
